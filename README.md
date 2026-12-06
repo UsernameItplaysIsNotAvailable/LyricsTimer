@@ -34,5 +34,3 @@ npm test
 ```
 
 *Uni Project with help of Gen AI*
-
-The integration tests use temporary lyrics folders, simulated playback, React, and the installed Lyrics Plus parser. To run them against a separate Lyrics Plus checkout, set `LYRICS_PLUS_SOURCE` to its custom-app directory. The helper connection test uses a temporary loopback port.
