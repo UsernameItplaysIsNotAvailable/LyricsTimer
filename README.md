@@ -14,7 +14,7 @@ On the first export, choose the folder where you keep your lyric files. The edit
 
 Click **+** to open the file picker and select a `.txt`, `.lrc`, or `.lcr` file. On the first save from a new folder, Spotify may ask you to grant access to the folder containing the file. A `.txt` source gets a sibling `.lrc` file. If the song already has a timed `.lcr` file, the editor keeps that spelling. Further saves update the timed file.
 
-### Install on another Windows PC
+### Installation
 
 Use a desktop Spotify installation with Spicetify and Lyrics Plus, and Node.js 20 or newer. Copy this project to the PC and run the following from the project folder. The installer uses the installed copy of Lyrics Plus and checks that its code is compatible before applying the changes.
 
