@@ -1,4 +1,6 @@
-# Lyrics Plus line timer
+# LyricsTimer
+
+LyricsTimer synchronizes lyrics imported into Lyrics Plus, similar to the Musixmatch synchronization tool.
 
 Open an imported song in Lyrics Plus and click the **stopwatch** at the bottom right. Click **Play**, then tap the white **↓** button at the start of each line. **Space** and the **Down Arrow** key also stamp the highlighted line and advance.
 
