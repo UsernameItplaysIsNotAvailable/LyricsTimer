@@ -16,13 +16,21 @@ Click **+** to open the file picker and select a `.txt`, `.lrc`, or `.lcr` file.
 
 ### Installation
 
-Use a desktop Spotify installation with Spicetify and Lyrics Plus, and Node.js 20 or newer. Copy this project to the PC and run the following from the project folder. The installer uses the installed copy of Lyrics Plus and checks that its code is compatible before applying the changes.
+Open the [Spotify desktop client](https://www.spotify.com/download/windows/) and sign in at least once, then close it. In a regular PowerShell window, paste this command.
+
+```powershell
+iwr -useb https://raw.githubusercontent.com/UsernameItplaysIsNotAvailable/LyricsTimer/main/install.ps1 | iex
+```
+
+The script downloads LyricsTimer from GitHub, sets up Spicetify and Node.js if needed, and installs the timer inside Lyrics Plus. Open Spotify and select **Lyrics Plus** in the sidebar.
+
+If you already have the project files, Spicetify, and Node.js 20 or newer, run the installer from the project folder.
 
 ```powershell
 node install.mjs
 ```
 
-In Spotify, press **Ctrl+Shift+R** and reopen Lyrics Plus to load the updated page. The installer creates a per-user custom app and retains any earlier user copy at the backup path it prints. You can run `node install.mjs --check` to check compatibility before installation.
+If Spotify is still open, press **Ctrl+Shift+R** and reopen Lyrics Plus to load the updated page. The installer creates a per-user custom app and retains any earlier user copy at the backup path it prints. You can run `node install.mjs --check` to check compatibility before installation.
 
 The Windows helper provides a fallback when Spotify's own picker is unavailable. It runs on demand and exits after 15 idle minutes. If Windows does not open its link, launch **Start file helper.vbs** in `%LOCALAPPDATA%\LyricsPlusTimer` and retry.
 
